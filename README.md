@@ -1,4 +1,4 @@
-# Dokxid Local
+# dokxid's local tap
 
 ## How do I install these formulae?
 
